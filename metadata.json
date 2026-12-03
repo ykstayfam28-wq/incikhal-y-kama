@@ -1,0 +1,6 @@
+{
+  "name": "İncik Halı Yıkama",
+  "description": "Tam otomatik bantlı sistem, bitkisel şampuan ve izole kurutma odalarıyla profesyonel halı, koltuk, yorgan ve perde yıkama hizmeti.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
